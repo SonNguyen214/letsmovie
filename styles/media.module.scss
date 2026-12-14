@@ -1,0 +1,32 @@
+@import '_variables.scss';
+
+.body {
+    padding-top: $header_height;
+    background-color: $bg--soft_dark;
+    display: flex;
+    justify-content: center;
+    padding: $body_padding;
+
+    .content {
+        color: $light;
+        width: $content_width;
+        padding: $content_padding;
+        background-color: $bg--dark;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: $content_shadow;
+    }
+}
+
+.title {
+    font-size: 5rem;
+    text-align: center;
+    letter-spacing: 10px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    background-color: $primary;
+    padding: 10px 20px;
+    border-radius: 10px;
+    // color: $light;
+}
